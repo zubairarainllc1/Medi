@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A vibrant and modern image showcasing a person interacting with a digital health interface on a tablet, with medical icons floating around.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691463610-3c2ecf5fb3fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaWdpdGFsJTIwaGVhbHRoJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2MTU2NzcyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital health interface"
+    },
+    {
+      "id": "doctor-1",
+      "description": "Professional headshot of Dr. Emily Carter, a friendly female cardiologist.",
+      "imageUrl": "https://images.unsplash.com/photo-1550831106-0994fe8abcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZG9jdG9yJTIwaGVhZHNob3R8ZW58MHx8fHwxNzYxNTU5MjAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor headshot"
+    },
+    {
+      "id": "doctor-2",
+      "description": "Professional headshot of Dr. Ben Adams, a male pediatrician with a warm smile.",
+      "imageUrl": "https://images.unsplash.com/photo-1631596577204-53ad0d6e6978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkb2N0b3IlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjE1NTkyMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor headshot"
+    },
+    {
+      "id": "doctor-3",
+      "description": "Professional headshot of Dr. Olivia Garcia, a female dermatologist.",
+      "imageUrl": "https://images.unsplash.com/photo-1550831106-0994fe8abcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZG9jdG9yJTIwaGVhZHNob3R8ZW58MHx8fHwxNzYxNTU5MjAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor headshot"
+    },
+    {
+      "id": "doctor-4",
+      "description": "Professional headshot of Dr. David Chen, a male neurologist.",
+      "imageUrl": "https://images.unsplash.com/photo-1631558555818-ff6889981468?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkb2N0b3IlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjE1NTkyMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor headshot"
+    },
+    {
+      "id": "store-1",
+      "description": "Logo for 'Wellness Pharmacy'",
+      "imageUrl": "https://images.unsplash.com/photo-1719319330788-70ce2c0c6130?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGhhcm1hY3klMjBsb2dvfGVufDB8fHx8MTc2MTU2NzcyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharmacy logo"
+    },
+    {
+      "id": "store-2",
+      "description": "Logo for 'HealthFirst Drugs'",
+      "imageUrl": "https://images.unsplash.com/photo-1542820127-15378aaec857?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwaGFybWFjeSUyMGxvZ298ZW58MHx8fHwxNzYxNTY3NzI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharmacy logo"
+    },
+    {
+      "id": "store-3",
+      "description": "Logo for 'CityMed Pharmacy'",
+      "imageUrl": "https://images.unsplash.com/photo-1705831116680-caa2197a3429?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwaGFybWFjeSUyMGxvZ298ZW58MHx8fHwxNzYxNTY3NzI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharmacy logo"
+    },
+    {
+      "id": "store-4",
+      "description": "Logo for 'Community Care Rx'",
+      "imageUrl": "https://images.unsplash.com/photo-1542820127-15378aaec857?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwaGFybWFjeSUyMGxvZ298ZW58MHx8fHwxNzYxNTY3NzI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharmacy logo"
+    },
+    {
+      "id": "how-it-works-1",
+      "description": "A person using a smartphone to manage their health.",
+      "imageUrl": "https://images.unsplash.com/photo-1584515933487-779824d29309?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoZWFsdGglMjBhcHAlMjBvbiUyMHBob25lfGVufDB8fHx8MTc2MTU2NzcyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health app on phone"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Photo of Sarah J.",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwaG90b3xlbnwwfHx8fDE3NjE1NjgwNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person photo"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Photo of Michael B.",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwaG90b3xlbnwwfHx8fDE3NjE1NjgwNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person photo"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Photo of Jessica L.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwaG90b3xlbnwwfHx8fDE3NjE1NjgwNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person photo"
+    }
+  ]
+}
